@@ -1,0 +1,41 @@
+{
+  "formats": [
+    "src/components/studio/fields.tsx",
+    "src/components/studio/flight.ts",
+    "src/components/studio/studio.css",
+    "src/components/studio/words.ts",
+    "src/lib/download.ts",
+    "src/modules/catalog/fetch.ts",
+    "src/modules/drones/model.ts",
+    "src/modules/maps/assets.ts",
+    "src/modules/maps/contracts.ts",
+    "src/modules/maps/geometry.ts",
+    "src/modules/maps/model.ts",
+    "src/modules/maps/scan.ts",
+    "src/modules/maps/schema.ts",
+    "src/modules/render/spark-scene.tsx",
+    "src/modules/sim/math.ts",
+    "src/modules/studio/document.ts",
+    "src/modules/studio/ground.ts",
+    "src/modules/studio/library.ts",
+    "src/modules/studio/project.ts",
+    "src/modules/studio/race.ts"
+  ],
+  "editor": [
+    "scripts/build-editor.mjs",
+    "src/components/studio/editor.tsx",
+    "src/components/studio/files.ts",
+    "src/components/studio/plan.tsx",
+    "src/components/studio/route.tsx",
+    "src/components/studio/stage.tsx",
+    "src/components/studio/thumbnail.tsx",
+    "src/modules/maps/import.ts",
+    "src/modules/render/load-model.ts",
+    "src/modules/studio/colliders.ts",
+    "src/modules/studio/kits.ts",
+    "src/modules/studio/models.ts",
+    "src/modules/studio/primitives.ts",
+    "src/modules/studio/scene.ts",
+    "src/modules/studio/transforms.ts"
+  ]
+}
