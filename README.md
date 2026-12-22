@@ -14,7 +14,7 @@ docker compose up --build
 
 Open [127.0.0.1:3201](http://127.0.0.1:3201) in a current Chrome browser. No account, API key or database is required. Stop with `docker compose down`.
 
-Start with **Create a map**. Use **Build** to add objects. You can also import GLB, GLTF with its files, or a SPLAT scan. Use **Save locally** to keep a draft. Choose **Export project (.json)** to move it to the simulator. The GLB export contains the scene geometry.
+Start with **Create a map** or open a JSON backup with **Import files**. Use **Build** to add objects. You can also import GLB, GLTF with its files, or a SPLAT scan. Use **Save locally** to keep a draft. Choose **Export project (.json)** to move it to the simulator. The GLB export contains the scene geometry.
 
 The editor owns the `formats` and `editor` groups in `exports.json`. Share format changes with the video tool before updating the simulator. Test flights are available when the editor runs inside the simulator.
 

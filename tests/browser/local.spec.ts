@@ -20,11 +20,13 @@ test("local workspace", async ({ page, baseURL }, info) => {
   const dialog = page.getByRole("dialog");
   const download = page.waitForEvent("download");
   await dialog.getByText("Export project (.json)").click();
-  expect((await download).suggestedFilename()).toBe("Local course.json");
+  const project = await download;
+  expect(project.suggestedFilename()).toBe("Local course.json");
   await dialog.getByRole("button", {name: "Save locally"}).click();
   await expect(dialog).toHaveCount(0);
   await page.reload();
-  await page.getByRole("button", {name:"Local course"}).click();
+  await expect(page.getByRole("button", {name:"Local course"})).toBeVisible();
+  await page.locator('input[accept=".json"]').setInputFiles((await project.path())!);
   await expect(page.getByLabel("Map name")).toHaveValue("Local course");
   if (process.env.CAPTURE_DOCS) await page.screenshot({path: "docs/" + info.project.name + ".png"});
   expect(unexpected).toEqual([]);

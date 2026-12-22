@@ -1,11 +1,11 @@
 "use client";
 import dynamic from "next/dynamic";
 import { useEffect, useState } from "react";
-import { ArrowRight, Trash2 } from "lucide-react";
+import { ArrowRight, Trash2, Upload } from "lucide-react";
 import { Brand } from "@/components/brand";
 import { LanguageMenu } from "@/components/preferences";
 import { useWords } from "@/components/studio/words";
-import { blank, drafts, remember, type Draft } from "@/modules/studio/document";
+import { blank, drafts, remember, restore, type Draft } from "@/modules/studio/document";
 const Editor = dynamic(() => import("@/components/studio/editor"), { ssr: false });
 
 export default function Home() {
@@ -26,6 +26,16 @@ export default function Home() {
       </div>
       <div className="st">
         <button className="primary" onClick={() => show(blank(w("untitled")))}>{w("new")} <ArrowRight /></button>
+        <label className="inline-flex cursor-pointer items-center gap-2 p-3">
+          <Upload size={16}/> {w("file")} (.json)
+          <input type="file" className="sr-only" accept=".json" onChange={async event => {
+            const file = event.target.files?.[0];
+            event.target.value = "";
+            if (!file) return;
+            try { const project = await restore(file); fail(false); show(project); }
+            catch { fail(true); }
+          }} />
+        </label>
         {error && <p role="alert">{w("failed")}</p>}
         {rows.length > 0 && <h2>{w("drafts")}</h2>}
         {rows.map(d => <div key={d.id} className="st-row">
