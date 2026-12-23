@@ -41,7 +41,9 @@ npx playwright install chrome
 npm run test:browser
 ```
 
-[Open an issue](https://github.com/FlyGround-Drone/flyground-map-editor/issues) or read [Contributing](CONTRIBUTING.md) to submit changes. `npm run upstream` verifies the source snapshots without accessing other repositories.
+[Open an issue](https://github.com/FlyGround-Drone/flyground-map-editor/issues) or read [Contributing](CONTRIBUTING.md) to submit changes.
+
+This repository owns the 3D editor, the portable project format and the shared interface primitives. `npm run upstream` checks the exported files against the package allowlist.
 
 [Simulator](https://github.com/FlyGround-Drone/flyground-app) · [3D editor](https://github.com/FlyGround-Drone/flyground-map-editor) · [Video to map](https://github.com/FlyGround-Drone/flyground-video-to-map)
 

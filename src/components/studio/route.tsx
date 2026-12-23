@@ -1,5 +1,5 @@
 import { ArrowDown, ArrowUp, Crosshair, Trash2 } from "lucide-react";
-import { course, key, type MapProjectV3, type Marker, type Gate } from "@/modules/studio/project";
+import { course, key, type MapProjectV3, type Marker, type Gate } from "../../modules/studio/project";
 import { Field, XYZ } from "./fields";
 import { useWords } from "./words";
 

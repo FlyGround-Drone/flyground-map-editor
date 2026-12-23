@@ -1,7 +1,7 @@
 // Adapted from shadcn/ui (MIT). See THIRD_PARTY_NOTICES.md.
 import * as React from "react"
 import { cva, type VariantProps } from "class-variance-authority"
-import { cn } from "@/lib/utils"
+import { cn } from "../../lib/utils"
 import * as Slot from "@radix-ui/react-slot"
 
 const buttonVariants = cva(

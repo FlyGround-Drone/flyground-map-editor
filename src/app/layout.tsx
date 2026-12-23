@@ -1,10 +1,10 @@
-import { preferences } from "@/i18n/request";
+import { preferences } from "../i18n/request";
 import { PreferencesProvider } from "@/components/preferences";
 import localFont from "next/font/local";
 import "./globals.css";
 import "./site.css";
 import "./preferences.css";
-import "@/components/studio/studio.css";
+import "../components/studio/studio.css";
 const manrope = localFont({
   src: "./manrope.woff2",
   weight: "400 800",

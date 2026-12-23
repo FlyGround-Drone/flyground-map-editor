@@ -1,6 +1,6 @@
 import { useEffect, useRef, useMemo } from "react";
-import { grid } from "@/modules/studio/ground";
-import { degrees, pointAt, parts, type Stroke } from "@/modules/studio/project";
+import { grid } from "../../modules/studio/ground";
+import { degrees, pointAt, parts, type Stroke } from "../../modules/studio/project";
 import { markers } from "./route";
 import { useWords } from "./words";
 import type { StageProps } from "./stage";

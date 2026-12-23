@@ -4,16 +4,16 @@ import { useEffect, useRef, useState, useMemo, useCallback, lazy, Suspense } fro
 import * as T from "three";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 import { TransformControls } from "three/addons/controls/TransformControls.js";
-import type { Vec3 } from "@/modules/maps/contracts";
-import { resolveMapGeometry } from "@/modules/maps/geometry";
-import { baseTiles, dispose, land, light, objects, palette, type Palette } from "@/modules/studio/scene";
-import { parts, pointAt, type Marker, type Stroke, direction } from "@/modules/studio/project";
-import { resizeFrame, selectionHandle, type Delta } from "@/modules/studio/transforms";
+import type { Vec3 } from "../../modules/maps/contracts";
+import { resolveMapGeometry } from "../../modules/maps/geometry";
+import { baseTiles, dispose, land, light, objects, palette, type Palette } from "../../modules/studio/scene";
+import { parts, pointAt, type Marker, type Stroke, direction } from "../../modules/studio/project";
+import { resizeFrame, selectionHandle, type Delta } from "../../modules/studio/transforms";
 import type { Draft } from "@/modules/studio/drafts";
 import { useWords } from "./words";
 import { markers } from "./route";
 import { Plan } from "./plan";
-const Spark = lazy(() => import("@/modules/render/spark-scene"));
+const Spark = lazy(() => import("../../modules/render/spark-scene"));
 type Mode = "move" | "rotate" | "resize";
 export type StageProps = {
   d: Draft;

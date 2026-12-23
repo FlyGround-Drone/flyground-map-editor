@@ -1,5 +1,5 @@
 import { z } from "zod";
-import type { MapProjectV3, Piece } from "@/modules/studio/project";
+import type { MapProjectV3, Piece } from "../modules/studio/project";
 
 // A referenced external environment is not a self-contained map.
 export const storedWorldSchema = z.string().refine(() => false, "This project needs its original scenery.");

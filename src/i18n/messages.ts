@@ -1,5 +1,5 @@
 import type { Locale } from "./locale";
-import type English from "./en.json";
+import type English from "@/i18n/en";
 
 export type Catalog = typeof English;
 declare module "next-intl" {
@@ -9,9 +9,9 @@ declare module "next-intl" {
   }
 }
 const catalogs = {
-  en: () => import("./en.json"),
-  fr: () => import("./fr.json"),
-  es: () => import("./es.json"),
+  en: () => import("@/i18n/en"),
+  fr: () => import("@/i18n/fr"),
+  es: () => import("@/i18n/es"),
 };
 export async function loadMessages(locale: Locale): Promise<Catalog> {
   return (await catalogs[locale]()).default;
