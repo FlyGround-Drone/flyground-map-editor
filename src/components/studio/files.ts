@@ -1,18 +1,18 @@
-import { validateMapFile } from "@/modules/maps/assets";
-import { MAX_SCAN_BYTES } from "@/modules/maps/schema";
+import { validateMapFile } from "../../modules/maps/assets";
+import { MAX_SCAN_BYTES } from "../../modules/maps/schema";
 import { download, restore, type Draft } from "@/modules/studio/drafts";
-import { pack, unpack } from "@/modules/studio/library";
-import { embed, importPieces } from "@/modules/studio/models";
-import { key } from "@/modules/studio/project";
-import { dispose, fullScene, palette } from "@/modules/studio/scene";
-import type { Vec3 } from "@/modules/maps/contracts";
+import { pack, unpack } from "../../modules/studio/library";
+import { embed, importPieces } from "../../modules/studio/models";
+import { key } from "../../modules/studio/project";
+import { dispose, fullScene, palette } from "../../modules/studio/scene";
+import type { Vec3 } from "../../modules/maps/contracts";
 
 export async function insert(d: Draft, files: File[], at: Vec3) {
   const file = files.find((f) => /\.gltf$/i.test(f.name)) ?? files[0];
   if (/\.json$/i.test(file.name)) return restore(file);
   if (files.reduce((n, f) => n + f.size, 0) > MAX_SCAN_BYTES) throw Error("budget");
   if (/\.obj$/i.test(file.name)) {
-    const { readCollisionFile, softwarePreview } = await import("@/modules/maps/import"),
+    const { readCollisionFile, softwarePreview } = await import("../../modules/maps/import"),
       mesh = await readCollisionFile(file);
     return { ...d, manifest: { ...d.manifest, mesh, softwareMesh: await softwarePreview(mesh) } };
   }

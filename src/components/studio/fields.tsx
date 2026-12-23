@@ -1,8 +1,8 @@
 import { useState } from "react";
-import type { Vec3 } from "@/modules/maps/contracts";
+import type { Vec3 } from "../../modules/maps/contracts";
 import { useWords, type Word } from "./words";
 import type { Draft } from "@/modules/studio/drafts";
-import type { Stroke } from "@/modules/studio/project";
+import type { Stroke } from "../../modules/studio/project";
 
 export function Field({
   label,

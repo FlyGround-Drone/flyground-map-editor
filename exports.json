@@ -37,5 +37,38 @@
     "src/modules/studio/primitives.ts",
     "src/modules/studio/scene.ts",
     "src/modules/studio/transforms.ts"
+  ],
+  "ui": [
+    "src/app/globals.css",
+    "src/app/manrope.woff2",
+    "src/app/preferences.css",
+    "src/app/site.css",
+    "src/components/brand.tsx",
+    "src/components/language-menu.tsx",
+    "src/components/ui/button.tsx",
+    "src/components/ui/dialog.tsx",
+    "src/i18n/en.json",
+    "src/i18n/en.ts",
+    "src/i18n/es.json",
+    "src/i18n/es.ts",
+    "src/i18n/fr.json",
+    "src/i18n/fr.ts",
+    "src/i18n/locale.ts",
+    "src/i18n/messages.ts",
+    "src/lib/utils.ts"
+  ],
+  "local": [
+    "src/components/local-preferences.tsx",
+    "src/i18n/request.ts",
+    "src/platform/metadata.ts",
+    "src/platform/worlds.ts"
+  ],
+  "standalone": [
+    "src/app/layout.tsx",
+    "src/modules/studio/drafts.ts",
+    "src/platform/flight.ts"
+  ],
+  "storage": [
+    "src/components/studio/local-save.tsx"
   ]
 }

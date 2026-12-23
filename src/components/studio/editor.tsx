@@ -26,23 +26,23 @@ import {
   Upload,
   X,
 } from "lucide-react";
-import { validateMap } from "@/modules/maps/schema";
-import { IDENTITY_TRANSFORM } from "@/modules/maps/geometry";
+import { validateMap } from "../../modules/maps/schema";
+import { IDENTITY_TRANSFORM } from "../../modules/maps/geometry";
 import { backup, remember, restoreSnapshot, type Draft } from "@/modules/studio/drafts";
-import { brushes, pointAt, key, type Piece, type MapProjectV3, type Stroke } from "@/modules/studio/project";
-import { buildKit, type Kit, kits } from "@/modules/studio/kits";
-import { distribute, grid, scenery } from "@/modules/studio/ground";
-import { opening } from "@/modules/studio/models";
-import type { Vec3 } from "@/modules/maps/contracts";
+import { brushes, pointAt, key, type Piece, type MapProjectV3, type Stroke } from "../../modules/studio/project";
+import { buildKit, type Kit, kits } from "../../modules/studio/kits";
+import { distribute, grid, scenery } from "../../modules/studio/ground";
+import { opening } from "../../modules/studio/models";
+import type { Vec3 } from "../../modules/maps/contracts";
 import type { TestSession } from "./flight";
 import { useWords, type Word } from "./words";
 import { Vector3 } from "three";
-import { changed, orientSelection, resizeFrame } from "@/modules/studio/transforms";
+import { changed, orientSelection, resizeFrame } from "../../modules/studio/transforms";
 import Stage, { type StageProps } from "./stage";
 import { Field, Materials, XYZ } from "./fields";
 import { Route, markers, moveMarker } from "./route";
-import { LanguageMenu } from "../preferences";
-import { Save, projectLink, canAlign } from "./save";
+import { LanguageMenu } from "@/components/preferences";
+import { Save, projectLink, canAlign } from "@/components/studio/save";
 import { insert, glb } from "./files";
 import { KitIcon } from "./thumbnail";
 

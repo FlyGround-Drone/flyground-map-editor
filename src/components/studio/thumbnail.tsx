@@ -1,7 +1,7 @@
 import { memo, useEffect, useRef } from "react";
 import * as T from "three";
-import { objects, dispose } from "@/modules/studio/scene";
-import { buildKit, type Kit } from "@/modules/studio/kits";
+import { objects, dispose } from "../../modules/studio/scene";
+import { buildKit, type Kit } from "../../modules/studio/kits";
 // One shared renderer for every preview, including on devices with few contexts.
 const images = new Map<Kit, HTMLCanvasElement>();
 let renderer: T.WebGLRenderer | undefined;

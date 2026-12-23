@@ -1,5 +1,5 @@
 import { createStore, get, update } from "idb-keyval";
-import { downloadText } from "@/lib/download";
+import { downloadText } from "../../lib/download";
 import { MAX_SCAN_BYTES, validateMap } from "../maps/schema";
 import { validateMapFile } from "../maps/assets";
 import type { MapManifest, MapFileKind } from "../maps/contracts";
